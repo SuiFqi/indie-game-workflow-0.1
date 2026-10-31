@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Local outputs and operation records
+/输出物/
+/outputs/
+*.log
+回归测试*.txt
+*上传记录*.md
+上传请求.json
+上传准备清单.json
+
+# Excluded bundled knowledge resources
+knowledge/
+/知识库总览.md
+/知识来源索引.json
+/知识图谱.*

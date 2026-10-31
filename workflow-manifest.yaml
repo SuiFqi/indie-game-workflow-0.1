@@ -1,0 +1,58 @@
+workflow: indie-game-workflow
+version: '0.1'
+engine_profile:
+  new_project_target: project_defined
+  reference: references/godot-4.md
+  production_owner: godot-game-production
+  existing_project_override: true
+architecture:
+  core: references/core-workflow.md
+  contract: references/skill-contract.md
+  state: references/artifact-state.md
+  change_impact: references/change-impact.md
+  evidence: references/evidence-protocol.md
+  experiment: references/experiment-protocol.md
+  gates: references/gate-protocol.md
+  qa: references/qa-protocol.md
+  routing: references/routing-matrix.md
+  feedback: references/feedback-protocol.md
+  visual_direction: references/visual-direction-protocol.md
+  godot_production: references/godot-production.md
+  runtime_evidence: references/runtime-evidence.md
+  interaction_checks: references/interaction-checks.md
+  godot_topics: references/godot-topics.md
+  task_routing: references/task-routing.md
+task_entries:
+  catalog: references/task-catalog.json
+  semantics: optional_methods_under_existing_owners
+  direct_standalone: true
+  mandatory_pipeline: false
+stages: [GOVERNANCE, DECISION, DEFINITION, PRODUCTION, VALIDATION, FEEDBACK]
+stage_semantics: owner_work_category_not_G0_G6_milestone
+artifact_state:
+  approval: [OPEN, REVIEW, CONFIRMED, FROZEN]
+  freshness: [CURRENT, STALE, SUPERSEDED]
+  validation: [NOT_RUN, PASS, FAIL, INCONCLUSIVE]
+dependency_identity: artifact-id@version
+production_requires: [relevant_approved_spec, applicable_references, explicit_output, existing_authorization, current_dependencies]
+prototype_requires: [bounded_scope, hypothesis, declared_temporary_choices, observation_criteria, existing_authorization]
+prototype_result: actual_output_and_scoped_observations_or_explicit_limits
+qa_available: any_stage
+gate_decisions: [PASS, HOLD, RETURN]
+criterion_results: [NOT_RUN, PASS, FAIL, INCONCLUSIVE]
+handoff_statuses: [ACCEPTED, LIMITED, PENDING]
+acceptance_profiles:
+  solo-local:
+    selection: explicitly_solo_local_use_project
+    review: identified_self_check_and_user_acceptance
+  independent-review:
+    selection: existing_project_profile_or_default
+    independent_acceptance_required: [G3, G4, G5, G6]
+canonical_producers:
+  Playable Build: [godot-game-production, game-implementation]
+  QA Record: [game-qa]
+  Local Game Delivery: [game-build-delivery]
+
+delivery_boundary: complete_scoped_game_and_local_handoff
+production_planning: references/production-planning.md
+playtest: references/playtest-protocol.md

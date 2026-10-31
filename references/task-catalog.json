@@ -1,0 +1,88 @@
+{
+  "format": 1,
+  "owners": [
+    "game-project-core",
+    "game-project-init",
+    "game-core-design",
+    "game-system-design",
+    "game-world-design",
+    "level-design",
+    "visual-style-direction",
+    "character-design",
+    "level-art-direction",
+    "asset-production",
+    "game-implementation",
+    "godot-game-production",
+    "game-qa",
+    "game-build-delivery",
+    "game-feedback-loop"
+  ],
+  "tasks": [
+    {
+      "name": "godot-scene-blockout",
+      "owner": "godot-game-production",
+      "intent": "production",
+      "runtime_tool": true
+    },
+    {
+      "name": "godot-actor-integration",
+      "owner": "godot-game-production",
+      "intent": "production",
+      "runtime_tool": true
+    },
+    {
+      "name": "godot-camera-pass",
+      "owner": "godot-game-production",
+      "intent": "production",
+      "runtime_tool": true
+    },
+    {
+      "name": "godot-animation-pass",
+      "owner": "godot-game-production",
+      "intent": "production",
+      "runtime_tool": true
+    },
+    {
+      "name": "godot-ui-implementation",
+      "owner": "godot-game-production",
+      "intent": "production",
+      "runtime_tool": true
+    },
+    {
+      "name": "game-test-plan",
+      "owner": "game-qa",
+      "intent": "validation-plan",
+      "runtime_tool": false
+    },
+    {
+      "name": "game-smoke-check",
+      "owner": "game-qa",
+      "intent": "validation",
+      "runtime_tool": true
+    },
+    {
+      "name": "game-regression-check",
+      "owner": "game-qa",
+      "intent": "validation",
+      "runtime_tool": true
+    },
+    {
+      "name": "game-evidence-check",
+      "owner": "game-qa",
+      "intent": "validation",
+      "runtime_tool": true
+    },
+    {
+      "name": "game-ui-review",
+      "owner": "game-qa",
+      "intent": "validation",
+      "runtime_tool": true
+    },
+    {
+      "name": "game-package-check",
+      "owner": "game-qa",
+      "intent": "validation",
+      "runtime_tool": true
+    }
+  ]
+}

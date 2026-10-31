@@ -1,0 +1,21 @@
+# Capability Experiment Record
+
+- Experiment ID:
+- Goal:
+- Non-goals:
+- Objective hard errors:
+- Soft-quality stop line:
+- Baseline version/path/fingerprint:
+- Candidate version/path/fingerprint:
+- Samples:
+- Read whitelist:
+- Write whitelist:
+- User confirmation gate:
+- Known calibration result:
+- Unknown forward result:
+- Reverse KEEP result:
+- Full-load result:
+- Negative regressions:
+- Evidence locations:
+- Promotion decision:
+- Rollback parent:

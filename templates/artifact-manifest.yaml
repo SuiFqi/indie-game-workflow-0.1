@@ -1,0 +1,18 @@
+artifact_id: <id>
+artifact_type: <type>
+version: <version>
+owner: <skill>
+path: <actual-artifact-path>
+content_identity: <sha256-or-resolvable-git-revision>
+parent: null
+approval: OPEN
+freshness: CURRENT
+validation: NOT_RUN
+approval_evidence: null
+dependencies: [] # items: {artifact: id@version, consumed_fields: [field-or-behavior]}
+locked_fields: []
+flexible_fields: []
+acceptance_criteria: []
+evidence: []
+stale_reason: null
+last_validated: null
